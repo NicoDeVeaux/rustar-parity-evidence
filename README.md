@@ -1,8 +1,10 @@
 # ruSTAR parity evidence
 
-Raw evidence for the ruSTAR vs STAR 2.7.11b parity report in [seqeralabs/nf-verify](https://github.com/seqeralabs/nf-verify) (`research/rustar-parity/REPORT.md`). ruSTAR is [scverse/rustar-aligner](https://github.com/scverse/rustar-aligner) at `3158cd`.
+**Start with [REPORT.md](REPORT.md).**
 
-`run3/` is one full run of `research/rustar-parity/main.nf`. `run4/` reruns only `pe_default` and the two clipping cases, `pe_clip` and `pe_clip_adapter`, with the same layout:
+The report on ruSTAR's output parity with STAR 2.7.11b, the pipeline and grader that produced it ([pipeline/](pipeline/)), and the raw evidence. ruSTAR is [scverse/rustar-aligner](https://github.com/scverse/rustar-aligner) at `3158cd`.
+
+`run3/` is one full run of `pipeline/main.nf`; `run1/` and `run2/` hold the summaries of two earlier full runs. `run4/` reruns only `pe_default` and the two clipping cases, `pe_clip` and `pe_clip_adapter`, with the same layout:
 
 | Path | What |
 |---|---|
