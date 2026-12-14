@@ -1,0 +1,1 @@
+./STAR --runThreadN 8 --genomeDir star_gtf --readFilesIn r1.fq.gz r2.fq.gz --readFilesCommand zcat --outFileNamePrefix pe_sortwig__star_b/ --outSAMtype BAM SortedByCoordinate --outWigType bedGraph --quantMode GeneCounts

@@ -1,0 +1,1 @@
+./rustar-aligner --runThreadN 1 --genomeDir star_gtf --readFilesIn r1.fq.gz r2.fq.gz --readFilesCommand zcat --outFileNamePrefix pe_multi__rustar_t1/ --outSAMprimaryFlag AllBestScore --outSAMmultNmax 3 --outFilterMultimapNmax 50 --outSAMattributes NH HI AS nM NM MD jM jI XS MC

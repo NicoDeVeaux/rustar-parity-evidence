@@ -1,0 +1,1 @@
+./STAR --runThreadN 8 --genomeDir star_gtf --readFilesIn r1.fq.gz r2.fq.gz --readFilesCommand zcat --outFileNamePrefix pe_clip__star_a/ --clip3pAdapterSeq AGATCGGAAGAGC AGATCGGAAGAGC --clip3pAdapterMMp 0.1 0.1 --clip3pNbases 2 2 --clip5pNbases 3 3

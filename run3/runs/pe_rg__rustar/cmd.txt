@@ -1,0 +1,1 @@
+./rustar-aligner --runThreadN 8 --genomeDir star_gtf --readFilesIn r1.fq.gz r2.fq.gz --readFilesCommand zcat --outFileNamePrefix pe_rg__rustar/ --outSAMattrRGline ID:rg1 SM:s1 LB:l1 --outSAMattributes All --outSAMtype BAM Unsorted

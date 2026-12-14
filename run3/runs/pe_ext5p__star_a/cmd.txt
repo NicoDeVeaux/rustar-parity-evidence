@@ -1,0 +1,1 @@
+./STAR --runThreadN 8 --genomeDir star_gtf --readFilesIn r1.fq.gz r2.fq.gz --readFilesCommand zcat --outFileNamePrefix pe_ext5p__star_a/ --alignEndsType Extend5pOfRead1

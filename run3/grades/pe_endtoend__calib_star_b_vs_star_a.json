@@ -1,0 +1,81 @@
+{
+ "label": "pe_endtoend__calib_star_b_vs_star_a",
+ "verdict": "PASS",
+ "files": [
+  {
+   "file": "Aligned.out.sam",
+   "status": "PASS",
+   "reason": "records and header identical",
+   "detail": {
+    "records_gold": 988796,
+    "records_cand": 988796,
+    "records_identical": 988796,
+    "reads": 489944,
+    "reads_differing": 0,
+    "reads_differing_ignoring_0x100_and_tag_order": 0,
+    "header_equal": true,
+    "examples": []
+   }
+  },
+  {
+   "file": "Log.final.out",
+   "status": "PASS",
+   "reason": "same lines",
+   "detail": {
+    "lines_gold": 33,
+    "lines_cand": 33,
+    "shared": 33,
+    "order_identical": true,
+    "gold_only": [],
+    "cand_only": []
+   }
+  },
+  {
+   "file": "Log.out",
+   "status": "EXCLUDED",
+   "reason": "run log: command line, paths, timings"
+  },
+  {
+   "file": "Log.progress.out",
+   "status": "EXCLUDED",
+   "reason": "run log: timings"
+  },
+  {
+   "file": "SJ.out.tab",
+   "status": "PASS",
+   "reason": "same lines",
+   "detail": {
+    "lines_gold": 2649,
+    "lines_cand": 2649,
+    "shared": 2649,
+    "order_identical": true,
+    "gold_only": [],
+    "cand_only": []
+   }
+  },
+  {
+   "file": "cmd.txt",
+   "status": "EXCLUDED",
+   "reason": "command line differs by binary path"
+  },
+  {
+   "file": "exit.txt",
+   "status": "EXCLUDED",
+   "reason": "graded separately as the exit status"
+  },
+  {
+   "file": "stderr.txt",
+   "status": "EXCLUDED",
+   "reason": "captured stderr"
+  },
+  {
+   "file": "stdout.txt",
+   "status": "EXCLUDED",
+   "reason": "captured stdout"
+  }
+ ],
+ "exit": {
+  "gold": "0",
+  "cand": "0"
+ }
+}

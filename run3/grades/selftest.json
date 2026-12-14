@@ -1,0 +1,54 @@
+{
+ "label": "selftest",
+ "verdict": "PASS",
+ "controls": [
+  {
+   "control": "sam-pos+1",
+   "expect": "FAIL",
+   "got": "FAIL",
+   "ok": true
+  },
+  {
+   "control": "sam-tag-edit",
+   "expect": "FAIL",
+   "got": "FAIL",
+   "ok": true
+  },
+  {
+   "control": "sam-drop-record",
+   "expect": "FAIL",
+   "got": "FAIL",
+   "ok": true
+  },
+  {
+   "control": "sam-shuffle",
+   "expect": "PASS",
+   "got": "PASS",
+   "ok": true
+  },
+  {
+   "control": "sj-count+1",
+   "expect": "FAIL",
+   "got": "FAIL",
+   "ok": true
+  },
+  {
+   "control": "sj-reversed",
+   "expect": "PASS",
+   "got": "PASS",
+   "ok": true
+  },
+  {
+   "control": "log-unique+1",
+   "expect": "FAIL",
+   "got": "FAIL",
+   "ok": true
+  },
+  {
+   "control": "extra-file",
+   "expect": "FAIL",
+   "got": "FAIL",
+   "ok": true
+  }
+ ]
+}

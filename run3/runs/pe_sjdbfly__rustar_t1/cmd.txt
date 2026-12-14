@@ -1,0 +1,1 @@
+./rustar-aligner --runThreadN 1 --genomeDir star_nogtf --readFilesIn r1.fq.gz r2.fq.gz --readFilesCommand zcat --outFileNamePrefix pe_sjdbfly__rustar_t1/ --sjdbGTFfile genes.gtf --sjdbOverhang 100

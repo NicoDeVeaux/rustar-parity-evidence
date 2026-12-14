@@ -1,0 +1,135 @@
+{
+ "label": "pe_2pass__calib_star_b_vs_star_a",
+ "verdict": "PASS",
+ "files": [
+  {
+   "file": "Aligned.out.bam",
+   "status": "PASS",
+   "reason": "records and header identical",
+   "detail": {
+    "records_gold": 1001310,
+    "records_cand": 1001310,
+    "records_identical": 1001310,
+    "reads": 496150,
+    "reads_differing": 0,
+    "reads_differing_ignoring_0x100_and_tag_order": 0,
+    "header_equal": true,
+    "examples": []
+   }
+  },
+  {
+   "file": "Aligned.toTranscriptome.out.bam",
+   "status": "PASS",
+   "reason": "records and header identical",
+   "detail": {
+    "records_gold": 1760170,
+    "records_cand": 1760170,
+    "records_identical": 1760170,
+    "reads": 451798,
+    "reads_differing": 0,
+    "reads_differing_ignoring_0x100_and_tag_order": 0,
+    "header_equal": true,
+    "examples": []
+   }
+  },
+  {
+   "file": "Log.final.out",
+   "status": "PASS",
+   "reason": "same lines",
+   "detail": {
+    "lines_gold": 33,
+    "lines_cand": 33,
+    "shared": 33,
+    "order_identical": true,
+    "gold_only": [],
+    "cand_only": []
+   }
+  },
+  {
+   "file": "Log.out",
+   "status": "EXCLUDED",
+   "reason": "run log: command line, paths, timings"
+  },
+  {
+   "file": "Log.progress.out",
+   "status": "EXCLUDED",
+   "reason": "run log: timings"
+  },
+  {
+   "file": "ReadsPerGene.out.tab",
+   "status": "PASS",
+   "reason": "same lines",
+   "detail": {
+    "lines_gold": 46930,
+    "lines_cand": 46930,
+    "shared": 46930,
+    "order_identical": true,
+    "gold_only": [],
+    "cand_only": []
+   }
+  },
+  {
+   "file": "SJ.out.tab",
+   "status": "PASS",
+   "reason": "same lines",
+   "detail": {
+    "lines_gold": 2658,
+    "lines_cand": 2658,
+    "shared": 2658,
+    "order_identical": true,
+    "gold_only": [],
+    "cand_only": []
+   }
+  },
+  {
+   "file": "_STARpass1/Log.final.out",
+   "status": "PASS",
+   "reason": "same lines",
+   "detail": {
+    "lines_gold": 33,
+    "lines_cand": 33,
+    "shared": 33,
+    "order_identical": true,
+    "gold_only": [],
+    "cand_only": []
+   }
+  },
+  {
+   "file": "_STARpass1/SJ.out.tab",
+   "status": "PASS",
+   "reason": "same lines",
+   "detail": {
+    "lines_gold": 2653,
+    "lines_cand": 2653,
+    "shared": 2653,
+    "order_identical": true,
+    "gold_only": [],
+    "cand_only": []
+   }
+  },
+  {
+   "file": "cmd.txt",
+   "status": "EXCLUDED",
+   "reason": "command line differs by binary path"
+  },
+  {
+   "file": "exit.txt",
+   "status": "EXCLUDED",
+   "reason": "graded separately as the exit status"
+  },
+  {
+   "file": "stderr.txt",
+   "status": "EXCLUDED",
+   "reason": "captured stderr"
+  },
+  {
+   "file": "stdout.txt",
+   "status": "EXCLUDED",
+   "reason": "captured stdout"
+  }
+ ],
+ "exit": {
+  "gold": "0",
+  "cand": "0"
+ }
+}

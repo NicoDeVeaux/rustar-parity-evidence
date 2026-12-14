@@ -1,0 +1,1 @@
+./STAR --runThreadN 8 --genomeDir star_gtf --readFilesIn r1.fq.gz r2.fq.gz --readFilesCommand zcat --outFileNamePrefix pe_2pass__star_a/ --twopassMode Basic --quantMode TranscriptomeSAM GeneCounts --outSAMtype BAM Unsorted

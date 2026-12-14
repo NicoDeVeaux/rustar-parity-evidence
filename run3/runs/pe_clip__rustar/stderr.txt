@@ -1,0 +1,5 @@
+error: unexpected argument 'AGATCGGAAGAGC' found
+
+Usage: rustar-aligner [OPTIONS]
+
+For more information, try '--help'.

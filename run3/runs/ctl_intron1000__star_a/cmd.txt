@@ -1,0 +1,1 @@
+./STAR --runThreadN 8 --genomeDir star_gtf --readFilesIn r1.fq.gz r2.fq.gz --readFilesCommand zcat --outFileNamePrefix ctl_intron1000__star_a/ --alignIntronMax 1000 --alignMatesGapMax 1000

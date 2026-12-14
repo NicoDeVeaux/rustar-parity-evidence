@@ -1,0 +1,62 @@
+{
+ "label": "pe_clip__rustar_vs_star_t1",
+ "verdict": "FAIL",
+ "files": [
+  {
+   "file": "Aligned.out.sam",
+   "status": "FAIL",
+   "reason": "only in gold"
+  },
+  {
+   "file": "Log.final.out",
+   "status": "FAIL",
+   "reason": "only in gold"
+  },
+  {
+   "file": "Log.out",
+   "status": "EXCLUDED",
+   "reason": "run log: command line, paths, timings"
+  },
+  {
+   "file": "Log.progress.out",
+   "status": "EXCLUDED",
+   "reason": "run log: timings"
+  },
+  {
+   "file": "SJ.out.tab",
+   "status": "FAIL",
+   "reason": "only in gold"
+  },
+  {
+   "file": "cmd.txt",
+   "status": "EXCLUDED",
+   "reason": "command line differs by binary path"
+  },
+  {
+   "file": "exit.txt",
+   "status": "EXCLUDED",
+   "reason": "graded separately as the exit status"
+  },
+  {
+   "file": "stderr.txt",
+   "status": "EXCLUDED",
+   "reason": "captured stderr"
+  },
+  {
+   "file": "stdout.txt",
+   "status": "EXCLUDED",
+   "reason": "captured stdout"
+  }
+ ],
+ "exit": {
+  "gold": "0",
+  "cand": "2"
+ },
+ "failure_output": {
+  "cand": {
+   "stdout.txt": "",
+   "stderr.txt": "error: unexpected argument 'AGATCGGAAGAGC' found\n\nUsage: rustar-aligner [OPTIONS]\n\nFor more information, try '--help'.\n"
+  }
+ },
+ "note": "candidate did not exit 0"
+}

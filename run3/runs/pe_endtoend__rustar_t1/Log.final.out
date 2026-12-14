@@ -1,0 +1,37 @@
+                                 Started job on |	Dec 14 09:45:27
+                             Started mapping on |	Dec 14 09:45:28
+                                    Finished on |	Dec 14 09:46:16
+       Mapping speed, Million of reads per hour |	37.63
+
+                          Number of input reads |	500000
+                      Average input read length |	300
+                                    UNIQUE READS:
+                   Uniquely mapped reads number |	485901
+                        Uniquely mapped reads % |	97.18%
+                          Average mapped length |	300.00
+                       Number of splices: Total |	535540
+            Number of splices: Annotated (sjdb) |	534336
+                       Number of splices: GT/AG |	534844
+                       Number of splices: GC/AG |	682
+                       Number of splices: AT/AC |	2
+               Number of splices: Non-canonical |	12
+                      Mismatch rate per base, % |	0.14%
+                         Deletion rate per base |	0.00%
+                        Deletion average length |	1.27
+                        Insertion rate per base |	0.00%
+                       Insertion average length |	1.03
+                             MULTI-MAPPING READS:
+        Number of reads mapped to multiple loci |	4043
+             % of reads mapped to multiple loci |	0.81%
+        Number of reads mapped to too many loci |	18
+             % of reads mapped to too many loci |	0.00%
+                                  UNMAPPED READS:
+  Number of reads unmapped: too many mismatches |	98
+       % of reads unmapped: too many mismatches |	0.02%
+            Number of reads unmapped: too short |	9933
+                 % of reads unmapped: too short |	1.99%
+                Number of reads unmapped: other |	7
+                     % of reads unmapped: other |	0.00%
+                                  CHIMERIC READS:
+                       Number of chimeric reads |	0
+                            % of chimeric reads |	0.00%

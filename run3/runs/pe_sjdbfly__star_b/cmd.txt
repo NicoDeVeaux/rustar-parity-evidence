@@ -1,0 +1,1 @@
+./STAR --runThreadN 8 --genomeDir star_nogtf --readFilesIn r1.fq.gz r2.fq.gz --readFilesCommand zcat --outFileNamePrefix pe_sjdbfly__star_b/ --sjdbGTFfile genes.gtf --sjdbOverhang 100

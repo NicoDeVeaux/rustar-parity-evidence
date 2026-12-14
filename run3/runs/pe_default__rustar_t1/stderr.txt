@@ -1,0 +1,42 @@
+[2026-12-14T09:44:42Z INFO  rustar_aligner] rustar-aligner 0.2.0
+[2026-12-14T09:44:42Z INFO  rustar_aligner] 3158cd3 - linux/x86-64 (baseline) - built 2026-12-14T09:36:51Z
+[2026-12-14T09:44:42Z INFO  rustar_aligner] CPU: AVX-512 AVX2 SSE4.2 POPCNT detected
+[2026-12-14T09:44:42Z INFO  rustar_aligner] Use the x86-64-v4 build for best performance.
+[2026-12-14T09:44:42Z INFO  rustar_aligner] runMode: alignReads
+[2026-12-14T09:44:42Z INFO  rustar_aligner] runThreadN: 1
+[2026-12-14T09:44:42Z INFO  rustar_aligner] Starting read alignment...
+[2026-12-14T09:44:42Z INFO  rustar_aligner] Using single-threaded mode
+[2026-12-14T09:44:42Z INFO  rustar_aligner] Loading genome index from star_gtf
+[2026-12-14T09:44:42Z INFO  rustar_aligner::index::io] Loading genome from star_gtf...
+[2026-12-14T09:44:42Z INFO  rustar_aligner::index::io] Genome version is compatible with current STAR
+[2026-12-14T09:44:42Z INFO  rustar_aligner::index::io] Loaded genome: 7 chromosomes, 124583381 bytes
+[2026-12-14T09:44:42Z INFO  rustar_aligner::index::io] Loaded suffix array: 247131602 entries
+[2026-12-14T09:44:43Z INFO  rustar_aligner::index::io] Loaded SA index: nbases=12, 22369620 indices
+[2026-12-14T09:44:43Z INFO  rustar_aligner::index::io] Loaded sjdbInfo.txt: 116397 junctions, sjdbOverhang=100
+[2026-12-14T09:44:43Z INFO  rustar_aligner::index::io] Loaded 116397 annotated junctions from index sjdbInfo.txt
+[2026-12-14T09:44:43Z INFO  rustar_aligner::index::io] Loading transcriptome index files from star_gtf
+[2026-12-14T09:44:44Z INFO  rustar_aligner::index::io] Transcriptome index ready: 60000 transcripts, 46926 genes
+[2026-12-14T09:44:44Z INFO  rustar_aligner] Loaded 7 chromosomes, 124583381 bases
+[2026-12-14T09:44:44Z INFO  rustar_aligner::params] Window params: winBinNbits=16, winFlankNbins=4, winAnchorDistNbins=9, max window span (2^winBinNbits)*winAnchorDistNbins=589824
+[2026-12-14T09:44:44Z INFO  rustar_aligner] Running single-pass alignment
+[2026-12-14T09:44:44Z INFO  rustar_aligner] Writing SAM to pe_default__rustar_t1/Aligned.out.sam
+[2026-12-14T09:44:44Z INFO  rustar_aligner] Reading paired-end from r1.fq.gz and r2.fq.gz
+[2026-12-14T09:44:44Z INFO  rustar_aligner] Aligning paired-end reads...
+[2026-12-14T09:45:22Z INFO  rustar_aligner] Processed 100016 pairs...
+[2026-12-14T09:45:33Z INFO  rustar_aligner] Processed 200032 pairs...
+[2026-12-14T09:45:42Z INFO  rustar_aligner] Processed 300048 pairs...
+[2026-12-14T09:45:50Z INFO  rustar_aligner] Processed 400064 pairs...
+[2026-12-14T09:45:58Z INFO  rustar_aligner] Processed 500000 pairs...
+[2026-12-14T09:45:58Z INFO  rustar_aligner] Writing splice junction statistics to pe_default__rustar_t1/SJ.out.tab
+[2026-12-14T09:45:58Z INFO  rustar_aligner::junction::sj_output] Wrote 2653 junctions to pe_default__rustar_t1/SJ.out.tab (57 filtered by outSJfilter*)
+[2026-12-14T09:45:58Z INFO  rustar_aligner::stats] === Alignment Summary ===
+[2026-12-14T09:45:58Z INFO  rustar_aligner::stats] Number of input reads: 500000
+[2026-12-14T09:45:58Z INFO  rustar_aligner::stats] Uniquely mapped reads: 492078 (98.42%)
+[2026-12-14T09:45:58Z INFO  rustar_aligner::stats] Multi-mapped reads: 4069 (0.81%)
+[2026-12-14T09:45:58Z INFO  rustar_aligner::stats] Unmapped reads: 3835 (0.77%)
+[2026-12-14T09:45:58Z INFO  rustar_aligner::stats] Reads with too many loci: 18 (0.00%)
+[2026-12-14T09:45:58Z INFO  rustar_aligner::stats] Total mapped: 496147 (99.23%)
+[2026-12-14T09:45:58Z INFO  rustar_aligner] Wrote pe_default__rustar_t1/Log.final.out
+[2026-12-14T09:45:58Z INFO  rustar_aligner] Wrote pe_default__rustar_t1/Log.out
+[2026-12-14T09:45:58Z INFO  rustar_aligner] Wrote pe_default__rustar_t1/Log.progress.out
+[2026-12-14T09:45:58Z INFO  rustar_aligner] Alignment complete!

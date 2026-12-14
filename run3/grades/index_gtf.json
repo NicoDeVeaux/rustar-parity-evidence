@@ -1,0 +1,142 @@
+{
+ "label": "index_gtf",
+ "verdict": "PASS",
+ "files": [
+  {
+   "file": "Genome",
+   "status": "PASS",
+   "reason": "byte comparison (no semantic comparator)",
+   "detail": {
+    "gold": "2735910189f0",
+    "cand": "2735910189f0"
+   }
+  },
+  {
+   "file": "Log.out",
+   "status": "EXCLUDED",
+   "reason": "run log"
+  },
+  {
+   "file": "SA",
+   "status": "PASS",
+   "reason": "byte comparison (no semantic comparator)",
+   "detail": {
+    "gold": "647930fe96eb",
+    "cand": "647930fe96eb"
+   }
+  },
+  {
+   "file": "SAindex",
+   "status": "PASS",
+   "reason": "byte comparison (no semantic comparator)",
+   "detail": {
+    "gold": "50ca0a3403bd",
+    "cand": "50ca0a3403bd"
+   }
+  },
+  {
+   "file": "chrLength.txt",
+   "status": "PASS",
+   "reason": "byte comparison (no semantic comparator)",
+   "detail": {
+    "gold": "776d58889763",
+    "cand": "776d58889763"
+   }
+  },
+  {
+   "file": "chrName.txt",
+   "status": "PASS",
+   "reason": "byte comparison (no semantic comparator)",
+   "detail": {
+    "gold": "fc968886e845",
+    "cand": "fc968886e845"
+   }
+  },
+  {
+   "file": "chrNameLength.txt",
+   "status": "PASS",
+   "reason": "byte comparison (no semantic comparator)",
+   "detail": {
+    "gold": "4ad53119a30b",
+    "cand": "4ad53119a30b"
+   }
+  },
+  {
+   "file": "chrStart.txt",
+   "status": "PASS",
+   "reason": "byte comparison (no semantic comparator)",
+   "detail": {
+    "gold": "57fe56280525",
+    "cand": "57fe56280525"
+   }
+  },
+  {
+   "file": "exonGeTrInfo.tab",
+   "status": "PASS",
+   "reason": "byte comparison (no semantic comparator)",
+   "detail": {
+    "gold": "34d5d18cb3b5",
+    "cand": "34d5d18cb3b5"
+   }
+  },
+  {
+   "file": "exonInfo.tab",
+   "status": "PASS",
+   "reason": "byte comparison (no semantic comparator)",
+   "detail": {
+    "gold": "0aee20f4e633",
+    "cand": "0aee20f4e633"
+   }
+  },
+  {
+   "file": "geneInfo.tab",
+   "status": "PASS",
+   "reason": "byte comparison (no semantic comparator)",
+   "detail": {
+    "gold": "c0ed88cb90b9",
+    "cand": "c0ed88cb90b9"
+   }
+  },
+  {
+   "file": "genomeParameters.txt",
+   "status": "EXCLUDED",
+   "reason": "records the command line and versionGenome"
+  },
+  {
+   "file": "sjdbInfo.txt",
+   "status": "PASS",
+   "reason": "byte comparison (no semantic comparator)",
+   "detail": {
+    "gold": "bfe2032d5ca2",
+    "cand": "bfe2032d5ca2"
+   }
+  },
+  {
+   "file": "sjdbList.fromGTF.out.tab",
+   "status": "PASS",
+   "reason": "byte comparison (no semantic comparator)",
+   "detail": {
+    "gold": "3b80d57aa547",
+    "cand": "3b80d57aa547"
+   }
+  },
+  {
+   "file": "sjdbList.out.tab",
+   "status": "PASS",
+   "reason": "byte comparison (no semantic comparator)",
+   "detail": {
+    "gold": "711d62f6bde0",
+    "cand": "711d62f6bde0"
+   }
+  },
+  {
+   "file": "transcriptInfo.tab",
+   "status": "PASS",
+   "reason": "byte comparison (no semantic comparator)",
+   "detail": {
+    "gold": "51e498d48dc4",
+    "cand": "51e498d48dc4"
+   }
+  }
+ ]
+}

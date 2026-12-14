@@ -1,0 +1,1 @@
+./STAR --runThreadN 8 --genomeDir star_gtf --readFilesIn r1.fq.gz --readFilesCommand zcat --outFileNamePrefix se_default__star_b/ 
