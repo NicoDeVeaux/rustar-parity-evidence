@@ -1,0 +1,5 @@
+rustc 1.91.1 (ed61e7d7e 2025-11-07)
+cargo 1.91.1 (ea2d97820 2025-10-10)
+rustar-aligner 0.2.0
+3158cd3 - linux/x86-64 (baseline) - built 2026-12-14T12:21:36Z
+8ed2deb9985d3053b62386f9f1882ef186a6254ea58ecd1d4c46d739a85f1001  rustar-aligner
